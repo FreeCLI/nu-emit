@@ -1,5 +1,6 @@
 ifndef::env-github[:icons: font]
-:toc: preamble
+:toc: macro
+:toc-title:
 :toclevels: 2
 :sectanchors:
 
@@ -38,6 +39,15 @@ C-first API to emit Nushell-friendly structured rows (JSONL) without hand-rolled
 link:https://github.com/openshellorg/nu-emit/issues[Report Bug] ·
 link:https://github.com/openshellorg/nu-emit/issues[Request Feature]
 endif::[]
+
+++++
+<details>
+<summary>Table of Contents</summary>
+++++
+toc::[]
+++++
+</details>
+++++
 
 == About The Project
 
