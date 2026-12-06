@@ -8,36 +8,36 @@ ifdef::env-github[]
 ++++
 <a id="readme-top"></a>
 <div align="center">
-<a href="https://github.com/openshellorg/nu-emit/graphs/contributors"><img src="https://img.shields.io/github/contributors/openshellorg/nu-emit.svg?style=for-the-badge" alt="Contributors"></a>
-<a href="https://github.com/openshellorg/nu-emit/network/members"><img src="https://img.shields.io/github/forks/openshellorg/nu-emit.svg?style=for-the-badge" alt="Forks"></a>
-<a href="https://github.com/openshellorg/nu-emit/stargazers"><img src="https://img.shields.io/github/stars/openshellorg/nu-emit.svg?style=for-the-badge" alt="Stars"></a>
-<a href="https://github.com/openshellorg/nu-emit/issues"><img src="https://img.shields.io/github/issues/openshellorg/nu-emit.svg?style=for-the-badge" alt="Issues"></a>
-<a href="https://github.com/openshellorg/nu-emit/blob/main/LICENSE"><img src="https://img.shields.io/github/license/openshellorg/nu-emit.svg?style=for-the-badge" alt="License"></a>
+<a href="https://github.com/FreeCLI/nu-emit/graphs/contributors"><img src="https://img.shields.io/github/contributors/FreeCLI/nu-emit.svg?style=for-the-badge" alt="Contributors"></a>
+<a href="https://github.com/FreeCLI/nu-emit/network/members"><img src="https://img.shields.io/github/forks/FreeCLI/nu-emit.svg?style=for-the-badge" alt="Forks"></a>
+<a href="https://github.com/FreeCLI/nu-emit/stargazers"><img src="https://img.shields.io/github/stars/FreeCLI/nu-emit.svg?style=for-the-badge" alt="Stars"></a>
+<a href="https://github.com/FreeCLI/nu-emit/issues"><img src="https://img.shields.io/github/issues/FreeCLI/nu-emit.svg?style=for-the-badge" alt="Issues"></a>
+<a href="https://github.com/FreeCLI/nu-emit/blob/main/LICENSE"><img src="https://img.shields.io/github/license/FreeCLI/nu-emit.svg?style=for-the-badge" alt="License"></a>
 <br />
 <h3 align="center">nu-emit</h3>
 <p align="center">
 C-first API to emit Nushell-friendly structured rows (JSONL) without hand-rolled JSON strings.<br />
-<a href="https://github.com/openshellorg/nu-emit/issues">Report Bug</a>
+<a href="https://github.com/FreeCLI/nu-emit/issues">Report Bug</a>
 &middot;
-<a href="https://github.com/openshellorg/nu-emit/issues">Request Feature</a>
+<a href="https://github.com/FreeCLI/nu-emit/issues">Request Feature</a>
 </p>
 </div>
 ++++
 endif::[]
 
 ifndef::env-github[]
-image:https://img.shields.io/github/contributors/openshellorg/nu-emit.svg?style=for-the-badge[Contributors,link=https://github.com/openshellorg/nu-emit/graphs/contributors]
-image:https://img.shields.io/github/forks/openshellorg/nu-emit.svg?style=for-the-badge[Forks,link=https://github.com/openshellorg/nu-emit/network/members]
-image:https://img.shields.io/github/stars/openshellorg/nu-emit.svg?style=for-the-badge[Stars,link=https://github.com/openshellorg/nu-emit/stargazers]
-image:https://img.shields.io/github/issues/openshellorg/nu-emit.svg?style=for-the-badge[Issues,link=https://github.com/openshellorg/nu-emit/issues]
-image:https://img.shields.io/github/license/openshellorg/nu-emit.svg?style=for-the-badge[License,link=https://github.com/openshellorg/nu-emit/blob/main/LICENSE]
+image:https://img.shields.io/github/contributors/FreeCLI/nu-emit.svg?style=for-the-badge[Contributors,link=https://github.com/FreeCLI/nu-emit/graphs/contributors]
+image:https://img.shields.io/github/forks/FreeCLI/nu-emit.svg?style=for-the-badge[Forks,link=https://github.com/FreeCLI/nu-emit/network/members]
+image:https://img.shields.io/github/stars/FreeCLI/nu-emit.svg?style=for-the-badge[Stars,link=https://github.com/FreeCLI/nu-emit/stargazers]
+image:https://img.shields.io/github/issues/FreeCLI/nu-emit.svg?style=for-the-badge[Issues,link=https://github.com/FreeCLI/nu-emit/issues]
+image:https://img.shields.io/github/license/FreeCLI/nu-emit.svg?style=for-the-badge[License,link=https://github.com/FreeCLI/nu-emit/blob/main/LICENSE]
 
 = nu-emit
 
 C-first API to emit Nushell-friendly structured rows (JSONL) without hand-rolled JSON strings.
 
-link:https://github.com/openshellorg/nu-emit/issues[Report Bug] ·
-link:https://github.com/openshellorg/nu-emit/issues[Request Feature]
+link:https://github.com/FreeCLI/nu-emit/issues[Report Bug] ·
+link:https://github.com/FreeCLI/nu-emit/issues[Request Feature]
 endif::[]
 
 ++++
@@ -98,8 +98,8 @@ Scaffold. Headers + tiny encoder stub first; harden escaping and types next.
 
 === Related
 
-* https://github.com/openshellorg/nu-require — require / relaunch under Nu
-* https://github.com/openshellorg/shell-architecture — thesis
+* https://github.com/FreeCLI/nu-require — require / relaunch under Nu
+* https://github.com/FreeCLI/shell-architecture — thesis
 * https://www.nushell.sh/
 
 ++++
@@ -114,9 +114,9 @@ MIT — see link:LICENSE[].
 ++++
 == Contact
 
-Open Shell Org — openshell@devcentr.org
+FreeCLI — openshell@devcentr.org
 
-* Project: https://github.com/openshellorg/nu-emit
+* Project: https://github.com/FreeCLI/nu-emit
 * Site: https://openshellorg.github.io
 
 ++++
