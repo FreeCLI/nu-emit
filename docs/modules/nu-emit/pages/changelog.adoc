@@ -1,0 +1,16 @@
+= nu-emit Changelog
+:navtitle: Changelog
+
+== 2026-12-05
+
+* Renamed for FreeCLI: OpenShellOrg is now FreeCLI (freecli.org) and open-shell is now Plus Shell (`plush`); links point to github.com/FreeCLI and docs.freecli.org.
+
+== 2026-11-15
+
+* The README contents list now sits under the header inside the expander.
+
+== Unreleased
+
+* Docs: nu-emit index page author attributes credit Ryan Johnson (AMDphreak).
+* Docs: register Antora component `tools` with module `nu-emit`; cold-reader overview lede; same-component xref to `nu-require`.
+* Initial scaffold: C header + minimal JSONL emitter stub, MIT, docs.

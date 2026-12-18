@@ -3,3 +3,4 @@
 * xref:quick-start.adoc[C Quick Start]
 * xref:tiers.adoc[Emit Tiers]
 * xref:status.adoc[Status]
+* xref:changelog.adoc[Changelog]
